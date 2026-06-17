@@ -1,0 +1,87 @@
+{
+  "meta": {
+    "siteTitle": "张三的个人主页 | 全栈开发者",
+    "description": "张三的个人作品集与博客，专注于Web开发与用户体验。"
+  },
+  "hero": {
+    "name": "张三 (San Zhang)",
+    "role": "全栈开发工程师 / 独立开发者",
+    "bio": "热衷于用代码解决生活中的小痛点。5年Web开发经验，擅长 React 与 Node.js。目前专注于 AI 应用落地与效率工具开发。",
+    "avatarUrl": "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=400&h=400&fit=crop",
+    "resumeUrl": "/resume.pdf",
+    "ctaText": "查看我的作品"
+  },
+  "about": {
+    "title": "关于我",
+    "story": "我是一名对技术充满热情的开发者。从大学写下第一行 'Hello World' 开始，我就迷恋上了创造事物的过程。我相信好的技术应该是隐形的，它应该默默地为用户提供流畅的体验。",
+    "interests": [
+      "☕ 咖啡爱好者",
+      "📷 街头摄影",
+      "🏃 马拉松跑者",
+      "🐱 两只猫的铲屎官"
+    ]
+  },
+  "skills": {
+    "title": "技能栈",
+    "categories": [
+      {
+        "name": "前端开发",
+        "items": [ "React", "Vue.js", "Next.js", "TailwindCSS", "TypeScript" ]
+      },
+      {
+        "name": "后端与数据库",
+        "items": [ "Node.js", "Python", "PostgreSQL", "MongoDB", "Redis" ]
+      },
+      {
+        "name": "工具与DevOps",
+        "items": [ "Git", "Docker", "AWS", "Figma", "Notion" ]
+      }
+    ]
+  },
+  "projects": [
+    {
+      "title": "AI 智能阅读助手",
+      "description": "一款基于大模型的浏览器插件，能够自动总结网页长文并提取核心思维导图，帮助用户提升300%的阅读效率。",
+      "tags": [ "Chrome Extension", "React", "OpenAI API" ],
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=600&fit=crop",
+      "liveUrl": "https://github.com/",
+      "githubUrl": "https://github.com/"
+    },
+    {
+      "title": "极简任务管理看板",
+      "description": "抛弃繁琐的功能，回归任务管理的本质。支持拖拽排序、快捷键操作和本地离线存储。",
+      "tags": [ "Vue 3", "Pinia", "IndexedDB" ],
+      "imageUrl": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=800&h=600&fit=crop",
+      "liveUrl": "https://github.com/",
+      "githubUrl": "https://github.com/"
+    }
+  ],
+  "experience": [
+    {
+      "company": "某互联网大厂",
+      "role": "高级前端工程师",
+      "period": "2022 - 至今",
+      "details": "负责核心电商业务线的前端架构升级，将首屏加载时间缩短了40%。带领5人小队完成微前端改造。"
+    },
+    {
+      "company": "某知名SaaS创业公司",
+      "role": "全栈开发工程师",
+      "period": "2019 - 2022",
+      "details": "从0到1搭建企业级CRM系统，独立负责从数据库设计到前端UI实现的完整闭环。"
+    }
+  ],
+  "contact": {
+    "title": "与我联系",
+    "email": "hello@zhangsan.com",
+    "location": "中国 · 深圳 / 远程",
+    "socials": [
+      { "name": "GitHub", "url": "https://github.com/yourusername", "icon": "github" },
+      { "name": "LinkedIn", "url": "https://linkedin.com/in/yourusername", "icon": "linkedin" },
+      { "name": "Twitter / X", "url": "https://twitter.com/yourusername", "icon": "twitter" }
+    ]
+  },
+  "footer": {
+    "copyright": "© 2026 张三. All rights reserved.",
+    "techStack": "使用 ❤️ 和 HTML/Tailwind 构建"
+  }
+}
